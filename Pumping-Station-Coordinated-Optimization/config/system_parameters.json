@@ -1,0 +1,40 @@
+{
+  "system_parameters": {
+    "n_hours": 24,
+    "n_sides": 2,
+    "time_step": 3600,
+    "electricity_prices": [0.5056, 0.5056, 0.5056, 0.763, 0.763, 0.763, 0.763, 0.763, 0.5056, 0.5056, 0.5056,0.763, 0.763, 0.763,0.5056, 0.5056,0.2552,0.2552,0.2552, 0.2552, 0.2552, 0.2552, 0.2552, 0.2552]
+  },
+  "gravity_loss_coefficient": 0.055,
+  "reservoir_parameters": {
+    "initial_level": 56.5,
+    "min_level": 52,
+    "max_level": 57,
+    "base_area": 106000,
+    "plant_demand": 20
+  },
+
+  "pump_parameters": {
+    "left_side": {
+      "flow_range": [5,30],
+      "state": 0,
+      "max_mode_switches": 2
+    },
+    "right_side": {
+      "flow_range": [5,30],
+      "state": 0,
+      "max_mode_switches": 2
+    },
+   "performance_table_file": "config/pump_performance.txt"
+},
+  "upstream_parameters": {
+    "fixed_level": 60
+  },
+
+  "optimization_parameters": {
+    "max_iterations": 500,
+    "population_size": 2000,
+    "penalty_coefficient": 10,
+    "mutation_rate": 0.1
+  }
+}
